@@ -1,4 +1,9 @@
 import MyCourses from "./courses/courses";
+import MyEdu from "./education/education";
+import MyIntro from "./intro/intro";
+import MyWorkExp from "./projects/projects";
+import MySkills from "./skills/skills";
+import MyIndExp from "./indus/indus";
 function MainComp() {
     const handlePrint = () => {
         window.print();
@@ -13,7 +18,12 @@ function MainComp() {
                     </button>
                 </div>
                 <div>
+                    <MyIntro></MyIntro>
+                    <MySkills></MySkills>
+                    <MyIndExp></MyIndExp>
+                    <MyWorkExp></MyWorkExp>
                     <MyCourses></MyCourses>
+                    <MyEdu></MyEdu>
                 </div>
             </div>
         </div>
